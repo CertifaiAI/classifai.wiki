@@ -5,7 +5,7 @@ Welcome to the Classifai wiki!
 * [Quick Tour](https://docs.classifai.ai/quick-tour)
 * [System Requirements](https://docs.classifai.ai/product/system-requirements)
 * [Installation](https://docs.classifai.ai/product/installation)
-* [Quick Start](https://docs.classifai.ai/product/quickstart)
+* [Quickstart](https://docs.classifai.ai/product/quickstart)
 * [Features Breakdown](https://docs.classifai.ai/product/feature-breakdown)
 
 # Developer Docs
